@@ -74,6 +74,15 @@ OrthoLoC is a framework for UAV camera localization and calibration using orthog
 large-scale dataset and implementation of algorithms for matching, localization, and calibration of UAV
 imagery using orthophotos and digital surface models.
 
+### Related datasets
+
+- **AnyVisLoc** provides real DJI imagery from China with aerial and satellite reference maps for UAV visual
+  localization. [Dataset and code](https://github.com/UAV-AVL/Benchmark)
+- **MovingDrone**, introduced with OrthoTrack, provides photorealistic UAV sequences with dense 6-DoF ground truth
+  and co-registered geodata for continuous trajectory evaluation.
+  [OrthoTrack paper](https://arxiv.org/abs/2606.25245) ·
+  [Dataset and download instructions](https://github.com/cvg/orthotrack/blob/main/dataset/movingdrone.md)
+
 <a name="Dataset-Features"></a>
 
 ## :mag: Dataset Features
