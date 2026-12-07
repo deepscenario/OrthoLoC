@@ -65,6 +65,7 @@ We propose a large-scale benchmark dataset for UAV visual localization, which in
     * [🖼️ Visualization of Samples in the Dataset](#Visualization-of-Dataset-Samples)
 - [⚠️ License](#License)
 - [🙏 Acknowledgements](#Acknowledgements)
+- [🔗 Related datasets](#Related-Datasets)
 
 <a name="About-the-Project"></a>
 
@@ -73,15 +74,6 @@ We propose a large-scale benchmark dataset for UAV visual localization, which in
 OrthoLoC is a framework for UAV camera localization and calibration using orthographic geodata. The project provides a
 large-scale dataset and implementation of algorithms for matching, localization, and calibration of UAV
 imagery using orthophotos and digital surface models.
-
-### Related datasets
-
-- **AnyVisLoc** provides real DJI imagery from China with aerial and satellite reference maps for UAV visual
-  localization. [Dataset and code](https://github.com/UAV-AVL/Benchmark)
-- **MovingDrone**, introduced with OrthoTrack, provides photorealistic UAV sequences with dense 6-DoF ground truth
-  and co-registered geodata for continuous trajectory evaluation.
-  [OrthoTrack paper](https://arxiv.org/abs/2606.25245) ·
-  [Dataset and download instructions](https://github.com/cvg/orthotrack/blob/main/dataset/movingdrone.md)
 
 <a name="Dataset-Features"></a>
 
@@ -478,6 +470,17 @@ a goldmine for developers, researchers, and anyone curious about spatial informa
 - **Hamburg**: [geoportal-hamburg.de](https://www.geoportal-hamburg.de/)
 - **North Rhine-Westphalia**: [opengeodata.nrw.de](https://www.opengeodata.nrw.de/)
 - **Baden-Württemberg**: [opengeodata.lgl-bw.de](https://opengeodata.lgl-bw.de/)
+
+<a name="Related-Datasets"></a>
+
+## 🔗 Related datasets
+
+- **AnyVisLoc** provides real DJI imagery from China with aerial and satellite reference maps for UAV visual
+  localization. [Dataset and code](https://github.com/UAV-AVL/Benchmark)
+- **MovingDrone**, introduced with OrthoTrack, provides photorealistic UAV sequences with dense 6-DoF ground truth
+  and co-registered geodata for continuous trajectory evaluation.
+  [OrthoTrack paper](https://arxiv.org/abs/2606.25245) ·
+  [Dataset and download instructions](https://github.com/cvg/orthotrack/blob/main/dataset/movingdrone.md)
 
 ## Citation
 ```bibtex
