@@ -32,7 +32,9 @@ We propose a large-scale benchmark dataset for UAV visual localization, which in
 
 <a name="Updates"></a>
 
-## :update: Updates
+## 🆕 Updates
+
+- [x] **L06 Archive Fix (07.12.2026):** Restored `scale` and `sample_id` in 396 L06 training files and 44 L06 validation files. Please re-download the affected archives and replace any cached copies. [Issue #8](https://github.com/deepscenario/OrthoLoC/issues/8)
 
 - [x] **Source Code:** Releasing the official implementation of OrthoLoC.
 - [x] **Dataset Upload:** The full dataset is now available on [TUM servers](https://cvg.cit.tum.de/webshare/g/papers/Dhaouadi/OrthoLoC/).
