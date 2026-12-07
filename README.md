@@ -480,7 +480,7 @@ a goldmine for developers, researchers, and anyone curious about spatial informa
 - **MovingDrone**, introduced with OrthoTrack, provides photorealistic UAV sequences with dense 6-DoF ground truth
   and co-registered geodata for continuous trajectory evaluation.
   [OrthoTrack paper](https://arxiv.org/abs/2606.25245) ·
-  [Dataset and download instructions](https://github.com/cvg/orthotrack/blob/main/dataset/movingdrone.md)
+  [OrthoTrack repository](https://github.com/cvg/orthotrack)
 
 ## Citation
 ```bibtex
